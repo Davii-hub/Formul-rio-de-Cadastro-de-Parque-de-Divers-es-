@@ -1,2 +1,14 @@
-# Formulário de Cadastro de Parque de Diversões 
-Desenvolvido como parte de uma atividade acadêmica da faculdade, o projeto consiste em um formulário de cadastro de parques de diversões. A plataforma permite inserir informações como nome, localização e descrição do parque, proporcionando uma maneira simples e organizada de registrar e armazenar os dados. 
+# 🎡 Cadastro de Parque de Diversões
+
+Projeto desenvolvido para cadastrar e organizar informações de parques de diversões por meio de um formulário.
+
+## 🎯 Objetivo
+Facilitar o registro de dados e informações dos parques.
+
+## 📌 Funcionalidades
+- Formulário de cadastro.
+- Registro do nome e localização.
+- Inserção de descrições e informações.
+
+## 🎓 Desenvolvimento
+Projeto desenvolvido como atividade acadêmica da faculdade. 
